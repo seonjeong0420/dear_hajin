@@ -79,7 +79,11 @@ const Story = () => {
             </button>
             <div className={styles.story_lightbox_area}>
               <div className={styles.story_lightbox_image}>
-                <Image src={selectedStory.src} alt={selectedStory.desc} fill />
+                <Image
+                  src={publicPath(selectedStory.src)}
+                  alt={selectedStory.desc}
+                  fill
+                />
               </div>
               <p className={styles.story_lightbox_caption}>
                 {selectedStory.title} · {selectedStory.date}
