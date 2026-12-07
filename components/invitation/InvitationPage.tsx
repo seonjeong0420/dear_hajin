@@ -7,6 +7,7 @@ import EventInfo from "./EventInfo";
 import Story from "./Story";
 import Closing from "./Closing";
 import GrowthSection from "./Growth";
+import { publicPath } from "@/utils/path";
 
 export default function InvitationPage() {
   return (
@@ -17,7 +18,7 @@ export default function InvitationPage() {
             <h1 className="font_maru_200">{invitation.title}</h1>
             <div className={styles.imgarea}>
               <Image
-                src="/images/img_test.jpg"
+                src={publicPath("/images/img_main.jpg")}
                 alt="하진이 첫 번째 생일 대표 사진"
                 fill
                 priority

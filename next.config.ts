@@ -1,12 +1,10 @@
 import type { NextConfig } from "next";
 import path from "path";
 
-const repoName = "dear_hajin";
-const isGithubPages = process.env.GITHUB_PAGES === "true";
-
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const nextConfig: NextConfig = {
   output: "export", // 정적 export
-  basePath: isGithubPages ? `/${repoName}` : "",
+  basePath,
   trailingSlash: true,
 
   /* config options here */
@@ -14,8 +12,7 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
-  // cacheComponents: true,
-  // partialPrefetching: true,
+
   images: {
     unoptimized: true,
   },

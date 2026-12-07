@@ -2,6 +2,7 @@ import Image from "next/image";
 import MotionSection from "./MotionSection";
 import styles from "@/style/invitation/invitation.module.scss";
 import { invitation } from "@/data/invitation";
+import { publicPath } from "@/utils/path";
 
 const Greeting = () => {
   return (
@@ -26,7 +27,11 @@ const Greeting = () => {
         </span>
       </div>
       <div className={styles.imgarea}>
-        <Image src="/images/img_hajin.jpg" fill alt="하진이 백일 사진" />
+        <Image
+          src={publicPath("/images/img_hajin.jpg")}
+          fill
+          alt="하진이 백일 사진"
+        />
       </div>
     </MotionSection>
   );

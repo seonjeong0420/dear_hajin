@@ -1,6 +1,7 @@
 import Image from "next/image";
 import styles from "@/style/invitation/invitation.module.scss";
 import MotionSection from "./MotionSection";
+import { publicPath } from "@/utils/path";
 
 interface GrowthSectionProps {
   birthWeight: number;
@@ -53,7 +54,7 @@ export default function GrowthSection({
             <figure>
               <span>
                 <Image
-                  src="/images/img_0310.jpg"
+                  src={publicPath("/images/img_0310.jpg")}
                   fill
                   alt="하진이 태어났을 때"
                 />
@@ -64,7 +65,11 @@ export default function GrowthSection({
           <li>
             <figure>
               <span>
-                <Image src="/images/img_1129.jpg" fill alt="하진이 현재" />
+                <Image
+                  src={publicPath("/images/img_1129.jpg")}
+                  fill
+                  alt="하진이 현재"
+                />
               </span>
               <figcaption>첫 생일</figcaption>
             </figure>

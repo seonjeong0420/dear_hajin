@@ -2,6 +2,7 @@
 
 import { invitation } from "@/data/invitation";
 import styles from "@/style/invitation/invitation.module.scss";
+import { publicPath } from "@/utils/path";
 
 export default function Location() {
   const handleCopyAddress = async () => {
@@ -33,6 +34,11 @@ export default function Location() {
           className={`${styles.link_map} ${styles.naver}`}
           target="_blank"
           rel="noopener noreferrer"
+          style={
+            {
+              "--story-naverimage": `url("${publicPath("/images/img_navermap.png")}")`,
+            } as React.CSSProperties
+          }
         >
           네이버 지도
         </a>
@@ -41,6 +47,11 @@ export default function Location() {
           className={`${styles.link_map} ${styles.kakao}`}
           target="_blank"
           rel="noopener noreferrer"
+          style={
+            {
+              "--story-kakaoimage": `url("${publicPath("/images/img_kakaomap.png")}")`,
+            } as React.CSSProperties
+          }
         >
           카카오 맵
         </a>

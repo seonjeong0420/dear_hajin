@@ -460,10 +460,12 @@
     background-size: contain;
   }
   &.naver::before {
-    background-image: url(/images/img_navermap.png);
+    // background-image: url(/images/img_navermap.png);
+    background-image: var(--story-naverimage);
   }
   &.kakao::before {
-    background-image: url(/images/img_kakaomap.png);
+    // background-image: url(/images/img_kakaomap.png);
+    background-image: var(--story-kakaoimage);
   }
 }
 

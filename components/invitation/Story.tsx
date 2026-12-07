@@ -5,6 +5,7 @@ import styles from "@/style/invitation/invitation.module.scss";
 import { invitation } from "@/data/invitation";
 import Image from "next/image";
 import MotionSection from "./MotionSection";
+import { publicPath } from "@/utils/path";
 
 const Story = () => {
   const [selectedStory, setSelectedStory] = useState<
@@ -50,7 +51,7 @@ const Story = () => {
               onClick={() => setSelectedStory(data)}
               aria-label={`${data.title} 사진 크게 보기`}
             >
-              <Image src={data.src} fill alt={data.desc} />
+              <Image src={publicPath(data.src)} fill alt={data.desc} />
             </button>
           </li>
         ))}
