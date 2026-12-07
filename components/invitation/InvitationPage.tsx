@@ -18,7 +18,7 @@ export default function InvitationPage() {
             <h1 className="font_maru_200">{invitation.title}</h1>
             <div className={styles.imgarea}>
               <Image
-                src={publicPath("/images/img_main.jpg")}
+                src={publicPath("/images/img_test.jpg")}
                 alt="하진이 첫 번째 생일 대표 사진"
                 fill
                 priority

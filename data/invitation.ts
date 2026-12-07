@@ -42,7 +42,7 @@ export const invitation = {
       desc: `둘에서 셋이 되어 맞이하는\n우리의 결혼기념일`,
     },
     {
-      src: "/images/story/img_04.jpg",
+      src: "/images/story/img_04.JPG",
       date: "2026.03.30",
       title: "세 식구의 시작",
       desc: `집에 오자마자 시작된\n초보 엄빠의 육아 전쟁 😇`,
@@ -108,7 +108,7 @@ export const invitation = {
       desc: `엄마 아빠 도움 없이\n혼자 앉는 데 성공`,
     },
     {
-      src: "/images/story/img_15.jpg",
+      src: "/images/story/img_15.jpeg",
       date: "",
       title: "활동 반경 확장",
       desc: `두 손 두 발로\n세상을 탐험하기 시작!`,
