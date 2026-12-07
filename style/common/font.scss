@@ -1,0 +1,168 @@
+@font-face {
+  font-family: "MaruBuri";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
+  font-weight: 200;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MaruBuri";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2);
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MaruBuri";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MaruBuri";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2);
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MaruBuri";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2);
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiddleSchoolStudent";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/naverfont_08@1.0/Middleschool_student.woff")
+    format("woff");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Thin.woff2")
+    format("woff2");
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-ExtraLight.woff2")
+    format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Light.woff2")
+    format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Medium.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-SemiBold.woff2")
+    format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Bold.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-ExtraBold.woff2")
+    format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heejoy";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Black.woff2")
+    format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+
+.font_maru_200 {
+  font-family: "MaruBuri";
+  font-weight: 200;
+}
+.font_maru_300 {
+  font-family: "MaruBuri";
+  font-weight: 300;
+}
+.font_maru_400 {
+  font-family: "MaruBuri";
+  font-weight: 400;
+}
+.font_maru_600 {
+  font-family: "MaruBuri";
+  font-weight: 600;
+}
+.font_maru_700 {
+  font-family: "MaruBuri";
+  font-weight: 700;
+}
+
+.font_heejoy_100 {
+  font-family: "Heejoy";
+  font-weight: 100;
+}
+.font_heejoy_200 {
+  font-family: "Heejoy";
+  font-weight: 200;
+}
+.font_heejoy_300 {
+  font-family: "Heejoy";
+  font-weight: 300;
+}
+.font_heejoy_400 {
+  font-family: "Heejoy";
+  font-weight: 400;
+}
+.font_heejoy_500 {
+  font-family: "Heejoy";
+  font-weight: 500;
+}
+.font_heejoy_600 {
+  font-family: "Heejoy";
+  font-weight: 600;
+}
+.font_heejoy_700 {
+  font-family: "Heejoy";
+  font-weight: 700;
+}
+.font_heejoy_800 {
+  font-family: "Heejoy";
+  font-weight: 800;
+}
+.font_heejoy_900 {
+  font-family: "Heejoy";
+  font-weight: 900;
+}

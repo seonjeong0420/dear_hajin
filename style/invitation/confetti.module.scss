@@ -1,0 +1,77 @@
+.confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.piece {
+  position: absolute;
+  top: -20px;
+  display: block;
+  opacity: 0;
+  background: #788273;
+  border-radius: 1px;
+  animation-name: confetti-fall;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+
+  &:nth-child(3n) {
+    // background: #a36d5c;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+  }
+
+  &:nth-child(3n + 1) {
+    // background: #b9a58b;
+    background-color: var(--color-secondary);
+    transform: rotate(35deg);
+  }
+
+  &:nth-child(3n + 2) {
+    // background: #72563f;
+    background-color: var(--color-point);
+    width: 4px !important;
+    height: 12px !important;
+  }
+
+  &:nth-child(5n) {
+    // background: #d5c6aa;
+    background-color: #542c9d;
+    border-radius: 50%;
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.75;
+  }
+
+  50% {
+    transform: translate3d(var(--drift), 50vh, 0) rotate(180deg);
+    opacity: 0.65;
+  }
+
+  85% {
+    opacity: 0.45;
+  }
+
+  100% {
+    transform: translate3d(calc(var(--drift) * -0.5), 105vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .piece {
+    animation: none;
+    display: none;
+  }
+}
