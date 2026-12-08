@@ -109,7 +109,7 @@ export const invitation = {
     },
     {
       src: "/images/story/img_15.jpeg",
-      date: "",
+      date: "2026.12.06",
       title: "활동 반경 확장",
       desc: `두 손 두 발로\n세상을 탐험하기 시작!`,
     },
